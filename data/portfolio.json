@@ -1,0 +1,123 @@
+{
+  "personalInfo": {
+    "name": "Winsheer S. Ponio",
+    "role": "Information Technology Student",
+    "status": "IT-110 · AIBJ1",
+    "tagline": "Learning by building practical things for the web, databases, and beyond.",
+    "image": "./images/profile.jpg",
+    "imageAlt": "Winsheer performing a bicycle trick indoors",
+    "aboutImages": [
+      {
+        "src": "./images/van-harbor.jpg",
+        "alt": "Winsheer standing beside a white van near the harbor.",
+        "caption": "A day by the harbor with the van."
+      },
+      {
+        "src": "./images/van-palms.jpg",
+        "alt": "Winsheer posing beside a white van beneath palm trees.",
+        "caption": "Outdoors beneath the palms."
+      }
+    ],
+    "cta": {
+      "label": "Explore my work",
+      "href": "#projects"
+    },
+    "about": [
+      "I’m a Bachelor of Science in Information Technology student at Caraga State University in Butuan City. My current work includes introductory web development, SQL, and small programming exercises.",
+      "I enjoy cycling and exploring new places. I’m continuing to build my technical skills through study and practice, with the goal of creating clear, useful digital experiences."
+    ]
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/winsheerponio",
+      "description": "Code and repositories"
+    },
+    {
+      "label": "Previous portfolio",
+      "url": "https://winsheerponio.github.io/",
+      "description": "Earlier personal website"
+    }
+  ],
+  "resources": [
+    {
+      "label": "Final defense materials",
+      "description": "Open the shared Google Drive folder",
+      "url": "https://drive.google.com/drive/folders/1-xfMG_oZ_vwy5qXWjB05WyMDNOzqD4W9?usp=sharing"
+    }
+  ],
+  "contact": {
+    "email": "winsheerace@gmail.com"
+  },
+  "skills": [
+    {
+      "category": "Web foundations",
+      "intro": "Core tools used to build and style websites.",
+      "items": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "category": "Data and databases",
+      "intro": "Foundational experience organizing and working with data.",
+      "items": ["SQL basics", "Database design", "Student record management"]
+    },
+    {
+      "category": "IT and creative",
+      "intro": "Practical topics from previous study and portfolio work.",
+      "items": ["Cybersecurity fundamentals", "PC troubleshooting", "Photoshop"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Banking menu program",
+      "category": "Programming",
+      "description": "A command-line banking exercise with options for balance inquiries, deposits, and withdrawals. The earlier portfolio identifies it as a Code::Blocks project.",
+      "image": "./images/banking-output.png",
+      "imageAlt": "Console output showing deposit and balance operations in a banking menu program",
+      "technologies": ["Code::Blocks", "Console programming"],
+      "link": "./images/banking-output.png",
+      "linkLabel": "View output sample"
+    },
+    {
+      "title": "Student record system",
+      "category": "Programming",
+      "description": "A small console project with a menu for adding student records and displaying saved records. This menu-only illustration leaves out the sample records from the original portfolio image.",
+      "image": "./images/student-record-system.svg",
+      "imageAlt": "Illustrated menu for a student record console program; no sample student details shown",
+      "technologies": ["Console programming", "Record management"],
+      "link": "./images/student-record-system.svg",
+      "linkLabel": "View menu preview"
+    },
+    {
+      "title": "Printing service database",
+      "category": "Database",
+      "description": "A database design and implementation exercise for a printing service, described in the earlier portfolio as SQL coursework.",
+      "image": "./images/printing-database.svg",
+      "imageAlt": "Illustration of connected tables for a printing service database exercise",
+      "technologies": ["SQL", "Database design"],
+      "link": "./images/printing-database.svg",
+      "linkLabel": "View project illustration"
+    },
+    {
+      "title": "Earlier personal portfolio",
+      "category": "Web",
+      "description": "An earlier personal website introducing my background, skills, coursework, and contact details. This final-project version rebuilds the portfolio using vanilla HTML, CSS, JavaScript, and JSON.",
+      "image": "./images/legacy-portfolio.svg",
+      "imageAlt": "Illustration of a personal portfolio website layout",
+      "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap (original version)"],
+      "link": "https://github.com/winsheerponio/winsheerponio.github.io",
+      "linkLabel": "Visit previous project"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "2021–present",
+      "description": "Undergraduate IT studies at the Ampayon campus in Butuan City."
+    }
+  ],
+  "footer": {
+    "siteIdentity": "Winsheer S. Ponio",
+    "copyrightText": "All rights reserved."
+  }
+}

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A personal portfolio loaded from a local JSON file."
+    />
+    <meta name="theme-color" content="#f4f7fb" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="Portfolio home">
+          <span class="brand-mark" data-brand-mark aria-hidden="true">P</span>
+          <span class="brand-name" data-brand-name>Portfolio</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+        >
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-toggle-icon" aria-hidden="true"></span>
+        </button>
+
+        <nav
+          class="site-nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch color theme"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span data-theme-label>Dark mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" aria-busy="true">
+      <p class="loading-panel" data-loading role="status" aria-live="polite">
+        Loading portfolio content…
+      </p>
+      <section class="error-panel" data-load-error role="alert" hidden>
+        <h1>Portfolio content could not be loaded</h1>
+        <p data-error-message>
+          Check that the JSON file is available, then try again.
+        </p>
+        <button class="button button-primary" type="button" data-retry>
+          Try again
+        </button>
+      </section>
+
+      <div class="page-content" data-page-content hidden>
+        <section class="hero-section" id="home" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow" data-student-status></p>
+            <h1 id="hero-title">
+              <span class="hero-intro">Hello, I’m</span>
+              <span data-hero-name></span>
+            </h1>
+            <p class="hero-role" data-hero-role></p>
+            <p class="hero-tagline" data-hero-tagline></p>
+            <a class="button button-primary" data-hero-cta>
+              Explore my work
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link hero-secondary-link" href="#about">
+              Get to know me <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <figure class="hero-portrait">
+            <span class="portrait-orbit portrait-orbit-one" aria-hidden="true"></span>
+            <span class="portrait-orbit portrait-orbit-two" aria-hidden="true"></span>
+            <img data-profile-image alt="" />
+            <figcaption>
+              <span class="caption-dot" aria-hidden="true"></span>
+              <span data-photo-caption></span>
+            </figcaption>
+          </figure>
+
+          <a class="hero-scroll" href="#about">
+            <span aria-hidden="true">↓</span>
+            Scroll to explore
+          </a>
+        </section>
+
+        <section class="content-section about-section" id="about">
+          <div class="section-heading">
+            <p class="eyebrow">A little about me</p>
+            <h2>About</h2>
+          </div>
+          <div class="about-layout">
+            <div class="about-photo-gallery" data-about-images></div>
+            <div class="about-copy" data-about-copy></div>
+          </div>
+        </section>
+
+        <section class="content-section skills-section" id="skills">
+          <div class="section-heading">
+            <p class="eyebrow">Tools and topics</p>
+            <h2>Skills</h2>
+            <p class="section-lead">
+              A snapshot of the areas I’m learning and practicing.
+            </p>
+          </div>
+          <div class="skills-grid" data-skills-grid></div>
+        </section>
+
+        <section class="content-section projects-section" id="projects">
+          <div class="section-heading">
+            <p class="eyebrow">Selected coursework and personal work</p>
+            <h2>Projects</h2>
+            <p class="section-lead">
+              Small projects are where I practice, test ideas, and keep learning.
+            </p>
+          </div>
+
+          <div class="project-toolbar">
+            <div
+              class="project-filters"
+              data-project-filters
+              role="group"
+              aria-label="Filter projects by category"
+            ></div>
+            <label class="project-search">
+              <span>Search projects</span>
+              <input
+                type="search"
+                data-project-search
+                placeholder="Try “database”"
+              />
+            </label>
+          </div>
+          <p class="results-count" data-project-count aria-live="polite"></p>
+          <div class="project-grid" data-project-grid></div>
+        </section>
+
+        <section class="content-section education-section" id="education">
+          <div class="section-heading">
+            <p class="eyebrow">Learning journey</p>
+            <h2>Education</h2>
+          </div>
+          <div class="education-list" data-education-list></div>
+        </section>
+
+        <section class="contact-section" id="contact">
+          <div class="contact-copy">
+            <p class="eyebrow">Have a question or want to connect?</p>
+            <h2>Let’s talk.</h2>
+            <p>
+              Feel free to reach out by email or visit one of my profiles.
+            </p>
+          </div>
+          <div class="contact-details">
+            <p class="contact-label">Email</p>
+            <a class="contact-email" data-email></a>
+            <ul class="social-links" data-social-links></ul>
+            <ul class="resource-links" data-resource-links aria-label="Project resources"></ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer" data-site-footer hidden>
+      <a class="footer-brand" href="#home" data-footer-identity></a>
+      <p data-copyright></p>
+      <a class="back-to-top" href="#home" aria-label="Back to top">
+        <span aria-hidden="true">↑</span>
+      </a>
+    </footer>
+  </body>
+</html>

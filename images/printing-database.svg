@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" role="img" aria-labelledby="title description">
+  <title id="title">Printing service database illustration</title>
+  <desc id="description">An illustration of connected client, print order, and job tables.</desc>
+  <rect width="960" height="580" fill="#eaf3f7"/>
+  <circle cx="835" cy="82" r="95" fill="#d3edf0"/>
+  <rect x="70" y="75" width="820" height="430" rx="26" fill="#fff" stroke="#cfdee9" stroke-width="3"/>
+  <rect x="70" y="75" width="820" height="58" rx="26" fill="#10243a"/>
+  <path d="M70 108h820v25H70z" fill="#10243a"/>
+  <circle cx="105" cy="104" r="7" fill="#73d2df"/>
+  <circle cx="130" cy="104" r="7" fill="#f3bd76"/>
+  <circle cx="155" cy="104" r="7" fill="#89c89c"/>
+  <text x="195" y="111" fill="#fff" font-family="Arial, sans-serif" font-size="17" font-weight="700">PRINT SERVICE · DATA MODEL</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="110" y="180" width="250" height="235" rx="14" fill="#f7fafc" stroke="#b8cbd7" stroke-width="2"/>
+    <rect x="110" y="180" width="250" height="50" rx="14" fill="#147d94"/>
+    <path d="M110 215h250v15H110z" fill="#147d94"/>
+    <text x="135" y="212" fill="#fff" font-size="17" font-weight="700">CLIENTS</text>
+    <text x="135" y="270" fill="#536679" font-size="15">client_id</text>
+    <text x="135" y="312" fill="#536679" font-size="15">name</text>
+    <text x="135" y="354" fill="#536679" font-size="15">contact_info</text>
+    <path d="M135 282h200M135 324h200M135 366h200" stroke="#dce5eb" stroke-width="2"/>
+
+    <rect x="600" y="180" width="250" height="235" rx="14" fill="#f7fafc" stroke="#b8cbd7" stroke-width="2"/>
+    <rect x="600" y="180" width="250" height="50" rx="14" fill="#147d94"/>
+    <path d="M600 215h250v15H600z" fill="#147d94"/>
+    <text x="625" y="212" fill="#fff" font-size="17" font-weight="700">PRINT JOBS</text>
+    <text x="625" y="270" fill="#536679" font-size="15">job_id</text>
+    <text x="625" y="312" fill="#536679" font-size="15">service_type</text>
+    <text x="625" y="354" fill="#536679" font-size="15">status</text>
+    <path d="M625 282h200M625 324h200M625 366h200" stroke="#dce5eb" stroke-width="2"/>
+
+    <rect x="370" y="265" width="220" height="120" rx="14" fill="#fff9ee" stroke="#ebcf9f" stroke-width="2"/>
+    <text x="396" y="300" fill="#8d6327" font-size="16" font-weight="700">ORDERS</text>
+    <text x="396" y="336" fill="#6c6251" font-size="14">order_id · client_id</text>
+    <text x="396" y="360" fill="#6c6251" font-size="14">job_id · quantity</text>
+    <path d="M360 295h10M590 295h10" stroke="#147d94" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="360" cy="295" r="5" fill="#147d94"/>
+    <circle cx="600" cy="295" r="5" fill="#147d94"/>
+  </g>
+  <text x="110" y="465" fill="#718295" font-family="Arial, sans-serif" font-size="14">Illustrative data model, not an application screenshot</text>
+</svg>
